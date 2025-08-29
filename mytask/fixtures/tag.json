@@ -1,0 +1,9 @@
+[
+  {
+    "model": "mytask.tag",
+    "pk": 1,
+    "fields": {
+      "label": "Critical"
+    }
+  }
+]

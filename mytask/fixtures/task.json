@@ -1,0 +1,14 @@
+[
+  {
+    "model": "mytask.task",
+    "pk": 1,
+    "fields": {
+      "name": "Finalize UX research report",
+      "note": "Compile all user testing data and draft final recommendations for stakeholders.",
+      "due_date": "2024-01-20",
+      "create_at": "2023-12-05T10:45:00Z",
+      "category": 1,
+      "tag": [1, 2]
+    }
+  }
+]

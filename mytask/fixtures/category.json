@@ -1,0 +1,10 @@
+[
+  {
+    "model": "mytask.category",
+    "pk": 1,
+    "fields": {
+      "name": "Digital Innovation",
+      "hex_color": "#2563eb"
+    }
+  }
+]
